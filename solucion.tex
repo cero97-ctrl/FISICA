@@ -1,0 +1,96 @@
+\documentclass[12pt,a4paper]{article}
+
+% Paquetes básicos para idioma, matemáticas y formato
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage{amsmath}
+\usepackage{geometry}
+\usepackage{parskip}
+\geometry{a4paper, margin=2.5cm}
+
+\title{\textbf{Práctica 1: Determinación del Volumen de un Sólido}\\
+\large Explicación paso a paso de los métodos y Post-Laboratorio}
+\author{Laboratorio de Física}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section*{¡Hola! ¿De qué trata esta práctica?}
+Básicamente, el objetivo de esta práctica es aprender a calcular cuánto espacio ocupa un objeto (su volumen). Para hacerlo, vamos a usar dos caminos totalmente diferentes: uno usando matemáticas y fórmulas puras (midiendo con reglas o calibradores), y otro usando un truco físico muy famoso (el principio del desplazamiento del agua). ¡Vamos a ver de qué trata cada uno!
+
+\vspace{0.5cm}
+
+\section{El Procedimiento Experimental}
+
+\subsection{Primer Método: A pura matemática (Medición Directa)}
+Este método es el clásico. Si tienes un objeto con una forma geométrica perfecta (como un bloque rectangular, un cilindro o una bolita/esfera), puedes usar las fórmulas de geometría de toda la vida.
+
+\textbf{¿Qué tienes que hacer?}
+\begin{enumerate}
+    \item \textbf{Medir a fondo:} Vas a agarrar tus instrumentos (como el Vernier o el tornillo micrométrico) y vas a medir el largo, ancho, altura o diámetro de tus objetos. Lo vas a hacer \textit{varias veces} para estar seguro y reducir equivocaciones.
+    \item \textbf{Aplicar Teoría de Errores:} Como ninguna medición es 100\% perfecta humana y físicamente, vas a sacar promedios y calcular el error (ese $\pm \Delta V$) anotándolo en las tablas del anexo.
+    \item \textbf{Calcular el volumen:} Usas las fórmulas dependiendo de la forma:
+    \begin{itemize}
+        \item Bloque: $V = largo \times ancho \times altura$
+        \item Cilindro: $V = \pi \times (\frac{di\acute{a}metro}{2})^2 \times altura$
+        \item Esfera: $V = \frac{4}{3} \times \pi \times (\frac{di\acute{a}metro}{2})^3$
+    \end{itemize}
+    \item \textbf{Sacar el error relativo:} Esto te dirá porcentualmente qué tan precisa fue tu medición.
+\end{enumerate}
+
+\subsection{Segundo Método: El truco del agua (Desplazamiento)}
+Aquí nos olvidamos de las fórmulas geométricas y usamos el sentido común. Si metes un objeto en un vaso con agua, el nivel del agua va a subir. ¡Esa agua que subió es exactamente igual al volumen del objeto que metiste!
+
+\textbf{¿Qué tienes que hacer?}
+\begin{enumerate}
+    \item \textbf{Preparar la marca:} Llenas un vasito graduado con agua hasta una raya o marca que tú elijas como referencia (fíjate bien en la curvatura del agua, llamada menisco).
+    \item \textbf{Sumergir el objeto:} Metes tu bloque, cilindro o esfera con una pinza y con cuidado de no salpicar nada (si salpicas, pierdes volumen de agua y arruinas el experimento). Al hacer esto, el agua va a subir por encima de tu marca.
+    \item \textbf{Extraer el agua:} Con una inyectadora, vas a ir sacando poco a poco esa agua "extra" hasta que el nivel vuelva a bajar exactamente a tu marca original.
+    \item \textbf{Medir lo que sacaste:} El agua que te quedó dentro de la inyectadora es literalmente el volumen del objeto. ¡Así de fácil! Igual que antes, le calculas su error y listo.
+\end{enumerate}
+
+\vspace{1cm}
+
+\section{Post-Laboratorio: Explicaciones y Respuestas}
+Una vez que tengas tus datos, el profesor te pide que analices los resultados. Aquí te explico cómo responder a cada punto:
+
+\subsection*{1. ¿En qué porcentaje se diferencian los volúmenes obtenidos por ambos métodos? ¿En qué porcentaje son similares?}
+
+\textbf{¿Qué te están pidiendo?} 
+Quieren saber qué tan diferentes son los resultados de hacer el Método 1 vs el Método 2. Para esto usarás la fórmula de Diferencia Porcentual:
+
+\[
+\text{Diferencia porcentual} = \frac{V_{mayor} - V_{menor}}{V_{mayor}} \times 100
+\]
+
+\textbf{Cómo responder:}
+Aplicas la fórmula con los dos volúmenes que obtuviste para un mismo objeto. Por ejemplo, si con la regla te dio 10 cm$^3$ y con el agua te dio 9.5 cm$^3$, el mayor es 10 y el menor es 9.5. 
+El resultado te dará el porcentaje de diferencia (ejemplo: 5\%). 
+Para saber \textit{qué tan similares son}, solo restas ese número de 100. (Si se diferencian en un 5\%, entonces son similares en un 95\%). ¡Mientras más cercano al 100\% de similitud, mejor hiciste el experimento!
+
+\vspace{0.5cm}
+
+\subsection*{2. ¿Cuál de los dos métodos permite obtener un resultado más confiable en términos del error relativo? Explique.}
+
+\textbf{Respuesta y explicación:}
+Para responder a esto con tus propios datos experimentales, debes mirar cuál de los dos métodos te dio un \textbf{error relativo menor}. El que tenga el número más bajito, es el más confiable.
+
+\textit{Explicación teórica (el "por qué"):} 
+Por lo general, \textbf{el primer método (el de medición geométrica) suele ser más exacto} si usas buenos instrumentos (como un Vernier o un tornillo micrométrico, que son ultra precisos). 
+
+En cambio, en el segundo método (el del agua), dependes mucho de tu ojo humano para ver que el agua quede exactamente en la misma marquita, y dependes de la precisión de una inyectadora, que a veces tiene burbujas o se traba. Además, hay factores como que queden gotitas pegadas a las pinzas. Por lo tanto, el método geométrico suele acumular menos errores "tontos" siempre y cuando la figura geométrica sea perfecta.
+
+\vspace{0.5cm}
+
+\subsection*{3. Si se le entrega un sólido irregular (no tiene forma geométrica definida), ¿cuál método utilizaría?}
+
+\textbf{Respuesta:}
+Usaríamos obligatoriamente el \textbf{Segundo Método (Desplazamiento de agua)}.
+
+\textit{Explicación:} 
+Imagina que te dan una piedra normal y corriente de la calle, o una figurita de acción. No puedes usar el Método 1 porque no existe una fórmula matemática simple de "$largo \times ancho \times alto$" para una piedra toda deforme; no sabrías por dónde medirla con el calibrador. 
+El método de sumergir el objeto en agua no le importa la forma del objeto; el agua se adapta mágicamente a cualquier contorno, por lo que el volumen desplazado será exacto sin importar si el objeto es cuadrado, redondo o tiene forma de dinosaurio.
+
+\end{document}
